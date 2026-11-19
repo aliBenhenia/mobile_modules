@@ -7,12 +7,12 @@ Four standalone Expo apps (React Native + TypeScript, Expo SDK 58, React Native 
 | `ex00/` | A basic display |
 | `ex01/` | Say hello to the world |
 | `ex02/` | Calculator design |
-| `ex03/` | It's alive! (working calculator) |
+| `calculator_app/` | It's alive! (working calculator) |
 
 ## Running an exercise
 
 ```bash
-cd mobile0/ex03          # or ex00, ex01, ex02
+cd mobileModule00/calculator_app          # or ex00, ex01, ex02, calculator_app
 npm install
 npx expo start           # scan the QR code with Expo Go (Android / iOS)
 ```
@@ -32,7 +32,7 @@ Console output (`Button pressed`, `button pressed :<label>`) appears in the term
 ## Running the tests
 
 ```bash
-cd mobile0/ex03
+cd mobileModule00/calculator_app
 npm test                 # run the Jest suite
 npx tsc --noEmit         # type-check
 npx expo export --platform web   # prove the app bundles (writes dist/, delete afterwards)

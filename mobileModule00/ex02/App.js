@@ -6,6 +6,7 @@ import {
   Text,
   View,
 } from 'react-native';
+import { SafeAreaView } from 'react-native-safe-area-context';
 
 const ROWS = [
   ['7', '8', '9', 'C', 'AC'],
@@ -28,7 +29,7 @@ function Calculator() {
   }
 
   return (
-    <View style={styles.container}>
+    <SafeAreaView style={styles.container}>
       {/* AppBar */}
       <View style={styles.header}>
         <Text style={styles.title}>Calculator</Text>
@@ -62,7 +63,7 @@ function Calculator() {
       </View>
 
       <StatusBar style="light" />
-    </View>
+    </SafeAreaView>
   );
 }
 

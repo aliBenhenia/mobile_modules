@@ -3,6 +3,7 @@ import { useState } from 'react';
 import { StatusBar } from 'expo-status-bar';
 import { Parser } from 'expr-eval';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
+import { SafeAreaView } from 'react-native-safe-area-context';
 
 const ROWS = [
   ['7', '8', '9', 'C', 'AC'],
@@ -62,14 +63,14 @@ export default function App() {
   }
 
   return (
-    <View style={styles.container}>
+    <SafeAreaView style={styles.container}>
       <View style={styles.header}>
         <Text style={styles.title}>Calculator</Text>
       </View>
 
       <View style={styles.display}>
-        <Text style={styles.expression}>{expression}</Text>
-        <Text style={styles.result}>{result}</Text>
+        <Text style={styles.expression} numberOfLines={1} adjustsFontSizeToFit>{expression}</Text>
+        <Text style={styles.result} numberOfLines={1} adjustsFontSizeToFit>{result}</Text>
       </View>
 
       <View style={styles.keypad}>
@@ -99,7 +100,7 @@ export default function App() {
       </View>
 
       <StatusBar style="light" />
-    </View>
+    </SafeAreaView>
   );
 }
 
