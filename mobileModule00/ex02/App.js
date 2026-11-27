@@ -6,7 +6,10 @@ import {
   Text,
   View,
 } from 'react-native';
-import { SafeAreaView } from 'react-native-safe-area-context';
+import {
+  SafeAreaProvider,
+  SafeAreaView,
+} from 'react-native-safe-area-context';
 
 const ROWS = [
   ['7', '8', '9', 'C', 'AC'],
@@ -68,7 +71,11 @@ function Calculator() {
 }
 
 export default function App() {
-  return <Calculator />;
+  return (
+    <SafeAreaProvider>
+      <Calculator />
+    </SafeAreaProvider>
+  );
 }
 
 const styles = StyleSheet.create({
